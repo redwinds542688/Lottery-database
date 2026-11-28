@@ -1,6 +1,14 @@
 {
   "今彩539": [
     {
+      "period": "115000288",
+      "draw_date": "2026-11-28T00:00:00",
+      "numbers": "4 12 17 28 34",
+      "special_number": "",
+      "agreeing_sources": "台彩官方API, 奧索樂透網",
+      "checked_at": "2026-11-28 20:36:00"
+    },
+    {
       "period": "115000287",
       "draw_date": "2026-11-27T00:00:00",
       "numbers": "8 21 28 35 39",
