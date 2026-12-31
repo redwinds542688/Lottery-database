@@ -2,11 +2,11 @@
   "539": {
     "台彩官方API": {
       "first_fail_date": "2026-12-01",
-      "disabled": false,
+      "disabled": true,
       "last_success_date": "2026-11-29"
     },
     "i539.tw": {
-      "first_fail_date": null,
+      "first_fail_date": "2026-12-31",
       "disabled": false,
       "last_success_date": "2026-12-30"
     },
