@@ -85,12 +85,12 @@
   },
   "fantasy5": {
     "加州彩券官網": {
-      "first_fail_date": null,
+      "first_fail_date": "2027-01-02",
       "disabled": false,
       "last_success_date": "2027-01-01"
     },
     "lotteryusa.com": {
-      "first_fail_date": null,
+      "first_fail_date": "2027-01-02",
       "disabled": false,
       "last_success_date": "2027-01-01"
     },
@@ -102,7 +102,7 @@
     "lotto-8.com": {
       "first_fail_date": null,
       "disabled": false,
-      "last_success_date": "2027-01-01"
+      "last_success_date": "2027-01-02"
     },
     "twlottery.in": {
       "first_fail_date": "2026-08-25",
@@ -117,7 +117,7 @@
     "lotteryextreme.com": {
       "first_fail_date": null,
       "disabled": false,
-      "last_success_date": "2027-01-01"
+      "last_success_date": "2027-01-02"
     },
     "Google新聞搜尋": {
       "first_fail_date": "2026-08-25",
